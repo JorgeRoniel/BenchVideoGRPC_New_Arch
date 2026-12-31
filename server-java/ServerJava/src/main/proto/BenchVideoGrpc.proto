@@ -1,0 +1,31 @@
+syntax = "proto3";
+package videofilter;
+
+service VideoFilter {
+  rpc Process (stream VideoChunk) returns (stream ProcessedChunk);
+}
+
+enum FilterType {
+  GRAYSCALE = 0;
+  PENCIL = 1;
+}
+
+message VideoChunk {
+  bytes data = 1;
+  int32 largura = 2;
+  int32 altura = 3;
+  string fmt = 4;
+  bool eof = 5;
+  FilterType filter = 6;
+  int32 frame_index = 7;
+}
+
+message ProcessedChunk {
+  bytes data = 1;
+  int32 largura = 2;
+  int32 altura = 3;
+  string fmt = 4;
+  bool eof = 5;
+  int32 frame_index = 7;
+  int64 server_processing_time_ms = 8;
+}

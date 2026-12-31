@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">BenchVideoGRPC</string>
+    <string name="_10_0_2_2_50051">10.0.2.2:50051</string>
+    <string name="remoto_grpc">Remoto (gRPC)</string>
+    <string name="local_rendereffect">Local (RenderEffect)</string>
+    <string name="selecionar_video">Selecionar Vídeo</string>
+    <string name="executar_processamento">Executar Processamento</string>
+    <string name="tempo_de_execucao">Tempo de execução: -</string>
+    <string name="status_aguardando">Status: Aguardando...</string>
+    <string name="ip">10.0.2.2:50051</string>
+    <string name="remote">Remoto gRPC</string>
+    <string name="render">Local RenderEffect</string>
+</resources>

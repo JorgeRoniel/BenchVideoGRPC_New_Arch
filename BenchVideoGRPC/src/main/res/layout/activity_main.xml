@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView android:text="Filtro:" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <Spinner android:id="@+id/filterSpinner" android:layout_width="match_parent" android:layout_height="48dp" android:layout_marginBottom="8dp"/>
+
+        <TextView android:text="Vídeo:" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <Spinner android:id="@+id/videoSpinner" android:layout_width="match_parent" android:layout_height="48dp" android:layout_marginBottom="16dp"/>
+
+        <RadioGroup android:id="@+id/rgProcessing" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8dp">
+            <RadioButton android:id="@+id/rbLocal" android:text="Local" android:checked="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="16dp"/>
+            <RadioButton android:id="@+id/rbRemote" android:text="Remoto" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        </RadioGroup>
+
+        <EditText android:id="@+id/host_edit_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="IP:Porta" android:text="192.168.0.1:50051" android:visibility="gone" android:layout_marginBottom="8dp"/>
+
+        <LinearLayout android:orientation="vertical" android:background="#F0F0F0" android:padding="8dp" android:layout_marginBottom="16dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:id="@+id/text_status" android:text="Pronto" android:textStyle="bold" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            <TextView android:id="@+id/text_exec" android:text="Aguardando..." android:textSize="12sp" android:layout_marginTop="4dp" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+        <ProgressBar android:id="@+id/progressBar" android:layout_gravity="center" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="16dp"/>
+
+        <TextView android:text="Visualização:" android:textStyle="bold" android:layout_marginBottom="4dp" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="220dp"
+            android:background="#000000">
+
+            <VideoView
+                android:id="@+id/videoViewMain"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_gravity="center"/>
+
+            <TextView
+                android:id="@+id/labelVideoType"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:textColor="#FFFFFF"
+                android:background="#80000000"
+                android:padding="4dp"
+                android:layout_gravity="top|start"/>
+        </FrameLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="4dp">
+
+            <Button
+                android:id="@+id/btnPlayOriginal"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="Original"
+                android:layout_marginEnd="4dp"/>
+
+            <Button
+                android:id="@+id/btnPlayProcessed"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="Resultado"
+                android:layout_marginStart="4dp"/>
+        </LinearLayout>
+
+        <Button android:id="@+id/button_execute" android:text="Iniciar Teste (1x)" android:layout_marginTop="16dp" android:backgroundTint="@android:color/holo_blue_dark" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+        <Button
+            android:id="@+id/button_benchmark"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:backgroundTint="#47875D"
+            android:text="Benchmark (50x)" />
+        <Button android:id="@+id/btnStop" android:text="PARAR" android:enabled="false" android:layout_marginTop="8dp" android:backgroundTint="#D32F2F" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+    </LinearLayout>
+</ScrollView>

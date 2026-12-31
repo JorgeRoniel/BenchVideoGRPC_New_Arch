@@ -1,0 +1,92 @@
+/build
+
+####################################
+# Java
+####################################
+*.class
+*.log
+*.jar
+*.war
+*.ear
+hs_err_pid*
+replay_pid*
+
+####################################
+# Android
+####################################
+*.apk
+*.aab
+*.dex
+*.ap_
+*.so
+
+# Android runtime
+bin/
+gen/
+out/
+
+####################################
+# Gradle
+####################################
+.gradle/
+build/
+**/build/
+
+# Gradle local config
+gradle-app.setting
+gradlew.bat
+
+####################################
+# Android Studio / IntelliJ
+####################################
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Android Studio cache
+.caches/
+.navigation/
+captures/
+externalNativeBuild/
+
+####################################
+# Kotlin
+####################################
+*.kotlin_module
+
+####################################
+# NDK / CMake
+####################################
+.cxx/
+cmake-build-*/
+
+####################################
+# Local configuration (machine-specific)
+####################################
+local.properties
+keystore.properties
+*.jks
+*.keystore
+
+####################################
+# OS / Editor
+####################################
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.bak
+*~
+
+####################################
+# Logs & profiling
+####################################
+*.trace
+*.hprof
+
+####################################
+# Test artifacts
+####################################
+test-results/
+coverage/
